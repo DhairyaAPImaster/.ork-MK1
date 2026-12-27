@@ -30,6 +30,10 @@
 <img width="882" height="465" alt="image" src="https://github.com/user-attachments/assets/8967b881-40ce-4e61-a7e0-7a097ccc7279" />
 
 
+## How to build it?
+The Build Plan is inside the `/production/` folder.
+
+
 ## Repo Structure 
 
 `/production/` -> production files and **Build Plan**
