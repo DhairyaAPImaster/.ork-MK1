@@ -19,9 +19,13 @@
 ***3D printed parts materials-***
 
 Nose Cone -> PETG
+
 Fin Can -> ASA
+
 Centering rings -> PETG
+
 Motor Mount -> ASA or PETG... (probs will use PETG)
+
 Parachute holding ring -> PETG
 
 
