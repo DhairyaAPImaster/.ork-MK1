@@ -30,6 +30,10 @@
 <img width="882" height="465" alt="image" src="https://github.com/user-attachments/assets/8967b881-40ce-4e61-a7e0-7a097ccc7279" />
 
 
+## How to build it?
+The Build Plan is inside the `/production/` folder.
+
+
 ## Repo Structure 
 
 `/production/` -> production files and **Build Plan**
@@ -127,9 +131,10 @@
 | 2 Part Epoxy | amazon.in | 2.85 | [Link](https://www.amazon.in/dp/B0H624RL8F) |
 | White Spray Paint | amazon.in | 2.36 | [Link](https://www.amazon.in/dp/B09CGP1FPC) |
 | Student Launch Pad | rocketeers.in | 13.67 | [Link](https://rocketeers.in/product/student-launch-pad) |
+| Acetone (for fins vapor sommthing) | amazon.in | 2.90 | [Link](https://www.amazon.in/dp/B0HHRVX3H4?lv=shuf&hvlocphy=9061995&gad_source=4&linkCode=df0&hvptwo=&psc=1&mcid=dfefc26d124d3a50a3113fc98603204a&hvnetw=g&hvadid=710127721439&hvpone=&hvlocint=&hvcampaign=21585896082&hvpos=&hvdev=c&hvdvcmdl=&hvocijid=7582561718609007561-B0HHRVX3H4-&hvqmt=&hvexpln=0&tag=googleshopdes-21&hvtargid=pla-2503774878685&hvrand=7582561718609007561&channelId=415&ref_=asc_df_B0HHRVX3H4&plpRedirect=mhFallback) |
 | 3D Printed Parts | #printing-legion | 8.62 | |
 | Shipping | | 1.08 | |
-| **Total** | | **48.58** | |
+| **Total** | | **51.48** | |
 
 
 
