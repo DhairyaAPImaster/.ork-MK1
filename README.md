@@ -127,8 +127,9 @@
 | 2 Part Epoxy | amazon.in | 2.85 | [Link](https://www.amazon.in/dp/B0H624RL8F) |
 | White Spray Paint | amazon.in | 2.36 | [Link](https://www.amazon.in/dp/B09CGP1FPC) |
 | Student Launch Pad | rocketeers.in | 13.67 | [Link](https://rocketeers.in/product/student-launch-pad) |
-| Shipping | | 0.00 | |
-| **Total** | | **38.88** | |
+| 3D Printed Parts | #printing-legion | 8.62 | |
+| Shipping | | 1.08 | |
+| **Total** | | **48.58** | |
 
 
 
