@@ -119,7 +119,7 @@ The Build Plan is inside the `/production/` folder.
 
 
 
-## BOM
+# BOM
 
 | Item | Vendor | Price (USD) | Link |
 |---|---|---:|---|
@@ -131,12 +131,11 @@ The Build Plan is inside the `/production/` folder.
 | 2 Part Epoxy | amazon.in | 2.85 | [Link](https://www.amazon.in/dp/B0H624RL8F) |
 | White Spray Paint | amazon.in | 2.36 | [Link](https://www.amazon.in/dp/B09CGP1FPC) |
 | Student Launch Pad | rocketeers.in | 13.67 | [Link](https://rocketeers.in/product/student-launch-pad) |
-| Acetone (for fins vapor sommthing) | amazon.in | 2.90 | [Link](https://www.amazon.in/dp/B0HHRVX3H4?lv=shuf&hvlocphy=9061995&gad_source=4&linkCode=df0&hvptwo=&psc=1&mcid=dfefc26d124d3a50a3113fc98603204a&hvnetw=g&hvadid=710127721439&hvpone=&hvlocint=&hvcampaign=21585896082&hvpos=&hvdev=c&hvdvcmdl=&hvocijid=7582561718609007561-B0HHRVX3H4-&hvqmt=&hvexpln=0&tag=googleshopdes-21&hvtargid=pla-2503774878685&hvrand=7582561718609007561&channelId=415&ref_=asc_df_B0HHRVX3H4&plpRedirect=mhFallback) |
+| Acetone (for fin vapor smoothing) | amazon.in | 2.90 | [Link](https://www.amazon.in/dp/B0HHRVX3H4?lv=shuf&hvlocphy=9061995&gad_source=4&linkCode=df0&hvptwo=&psc=1&mcid=dfefc26d124d3a50a3113fc98603204a&hvnetw=g&hvadid=710127721439&hvpone=&hvlocint=&hvcampaign=21585896082&hvpos=&hvdev=c&hvdvcmdl=&hvocijid=7582561718609007561-B0HHRVX3H4-&hvqmt=&hvexpln=0&tag=googleshopdes-21&hvtargid=pla-2503774878685&hvrand=7582561718609007561&channelId=415&ref_=asc_df_B0HHRVX3H4&plpRedirect=mhFallback) |
+| SQ11 Mini Camera | amazon.in | 8.10 | [Link](https://www.amazon.in/dp/B0F6NBLYJ2) |
 | 3D Printed Parts | #printing-legion | 8.62 | |
 | Shipping | | 1.08 | |
-| **Total** | | **51.48** | |
-
-
+| **Total** | | **59.58** | |
 
 
 ## License 
